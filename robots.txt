@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zafarbek708k.github.io/sitemap.xml
