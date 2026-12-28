@@ -1,60 +1,74 @@
-# MrKarimov developer website
+# Zafarbek Karimov — portfolio & developer website
 
-Static developer website for GridArena, hosted at **https://zafarbek708k.github.io/**.
-This is a separate repository from the Flutter application. No application source,
-signing keys, SDK credentials, or build artifacts belong here.
+Responsive, English-only portfolio: **https://zafarbek708k.github.io/**.
+Static HTML, CSS and JavaScript. No framework, build step, analytics, cookies,
+contact-form backend, API keys, or third-party scripts. Assets are served locally.
 
-## Public URLs
+## Public pages
 
-- Developer website: https://zafarbek708k.github.io/
-- Authorized sellers: https://zafarbek708k.github.io/app-ads.txt
-- App support: https://zafarbek708k.github.io/support.html
-- Current privacy policy: https://zafarbek708k.github.io/privacy-policy.html
-- Android app: https://play.google.com/store/apps/details?id=com.karimov.gridwars.grid_wars
+- `/`: portfolio, 11 projects, experience, skills, education, contact.
+- `/Zafarbek-Karimov-CV.pdf`: downloadable two-page English CV.
+- `/resume.html`: printable CV source; export on A4 without browser headers/footers.
+- `/gridarena.html`: preserved GridArena product landing page.
+- `/support.html`: GridArena support.
+- `/privacy-policy.html`: current GridArena privacy policy.
+- `/app-ads.txt`: AdMob seller declaration. Keep this exact path.
 
-## GitHub Pages
+## Edit the portfolio
 
-Repository: `Zafarbek708k/zafarbek708k.github.io` (public).
-Publish from the `main` branch, root `/` folder, using GitHub Pages.
-The empty `.nojekyll` file keeps this as a plain static website.
-No package installation, JavaScript, build step, cookies, or analytics is needed by this site.
-Updates are deployed automatically after a push to `main`.
+`index.html` contains a complete English page usable without JavaScript.
+`portfolio.css` contains the responsive design and reduced-motion support.
+`portfolio-data.js` contains English copy, project descriptions, contributions,
+store links, technologies, and optional screenshot paths.
+`portfolio.js` adds filters, expandable projects, accessible detail dialogs,
+mobile navigation, and email copying. Email and phone actions use native links.
 
-## Finish linking the app in Play Console
+Keep the static content in `index.html` consistent when changing the project data.
+For experience or contact changes, update `resume.html` and re-export the PDF too.
+Employer projects are team contributions; the qualified 1M+ figure is the combined
+reach of contributed products from the owner's CV, not individual app downloads.
 
-1. Select GridArena in Google Play Console.
-2. Open **Grow users → Store presence → Store settings** (menu labels can vary).
-3. In **Store listing contact details → Website**, enter `https://zafarbek708k.github.io/`.
-   Use the website homepage here, not the `app-ads.txt` URL and not a GitHub repository URL.
-4. Save and publish the store listing change as required by Play Console.
-5. Confirm that the live app’s **App support → Website** opens this developer site.
-6. In AdMob, open the app’s verification / app-ads.txt section and choose the
-   available **Verify app** or **Check for updates** action.
-7. Allow up to 24 hours for crawling; store-website changes may also need up to
-   24 hours to be detected. Verification and app readiness are controlled by AdMob.
+## Add real project screenshots
 
-Google’s setup instructions: https://support.google.com/admob/answer/9363762
+Put optimized images in `assets/portfolio/`. Add a `cover` property to the matching
+project in `portfolio-data.js`, for example:
 
-## Publisher identity
+```js
+"cover": "assets/portfolio/oddiy-cover.webp"
+```
 
-`app-ads.txt` is UTF-8 text without a byte-order mark and contains exactly:
+The real screenshot replaces the decorative icon cover when loaded. On failure,
+the original cover remains. A 1200 × 800 landscape composition works well. Several
+portrait screenshots can be arranged on one canvas. For a no-JavaScript fallback,
+add the screenshot to the matching static card in `index.html` too.
+
+Current covers use public app icons where available and initials elsewhere. They
+are decorative project identifiers, not fabricated app screenshots. Attribution
+and font licensing are documented in `CREDITS.md`.
+
+## Publish
+
+Push reviewed changes to `main` in `Zafarbek708k/zafarbek708k.github.io`.
+GitHub Pages publishes from the root `/`; preserve `.nojekyll`.
+No Flutter build is involved. Preview using any local static server, then check
+mobile layout, project links, dialogs, CV download and preserved app pages.
+
+## Preserve AdMob and app support
+
+Keep `app-ads.txt`, `privacy-policy.html`, `support.html`, and their URLs stable.
+The existing `styles.css`, `policy.css`, favicon and game illustrations serve the
+GridArena pages and are separate from the portfolio design.
+
+The seller file must remain UTF-8 without a BOM, with this line and a final newline:
 
 ```text
 google.com, pub-8502761848934138, DIRECT, f08c47fec0942fa0
 ```
 
-The publisher ID is public and is the correct identifier for this file.
-The supplied AdMob application ID, `ca-app-pub-8502761848934138~1183219450`,
-belongs in SDK application configuration when ads are integrated. It is not an
-ad-unit ID and does not belong in `app-ads.txt`.
+Google Play developer **Website**: `https://zafarbek708k.github.io/`.
+Google Play **Privacy policy**: `https://zafarbek708k.github.io/privacy-policy.html`.
+These are separate fields. This repository cannot change Play Console settings
+or guarantee AdMob approval. The portfolio footer links to all app support pages.
 
-Publishing this website does not initialize the Ads SDK or enable ads in the Flutter app.
-The updated privacy policy describes optional rewarded ads, Firebase services,
-and user choices. Set its URL in Play Console and AdMob Privacy & messaging.
-This repository does not change the old Google Sites page automatically.
-
-## Assets
-
-The six WebP game illustrations were copied from the owner’s existing GridArena
-project assets, with permission under this website setup request. The favicon is
-an original simple vector mark. No external fonts or remote asset scripts are loaded.
+Do not commit identity documents, signing keys, SDK secrets, private employer
+files, Flutter application source, or build artifacts to this public website.
