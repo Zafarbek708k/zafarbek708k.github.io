@@ -9,7 +9,7 @@ signing keys, SDK credentials, or build artifacts belong here.
 - Developer website: https://zafarbek708k.github.io/
 - Authorized sellers: https://zafarbek708k.github.io/app-ads.txt
 - App support: https://zafarbek708k.github.io/support.html
-- Current privacy policy: https://sites.google.com/view/gridwarsprivicypolicy/home
+- Current privacy policy: https://zafarbek708k.github.io/privacy-policy.html
 - Android app: https://play.google.com/store/apps/details?id=com.karimov.gridwars.grid_wars
 
 ## GitHub Pages
@@ -49,8 +49,9 @@ belongs in SDK application configuration when ads are integrated. It is not an
 ad-unit ID and does not belong in `app-ads.txt`.
 
 Publishing this website does not initialize the Ads SDK or enable ads in the Flutter app.
-The existing privacy policy stays at its current URL. Review that policy and Play
-Console disclosures when the application actually begins serving ads.
+The updated privacy policy describes optional rewarded ads, Firebase services,
+and user choices. Set its URL in Play Console and AdMob Privacy & messaging.
+This repository does not change the old Google Sites page automatically.
 
 ## Assets
 
